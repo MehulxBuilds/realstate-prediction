@@ -1,3 +1,6 @@
 venv*
 .env*
 __pycache__*
+
+house_model.joblib
+house_features.joblib
